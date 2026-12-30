@@ -78,6 +78,8 @@
 - [Persian License Plate Recognition](https://github.com/Gholamrezadar/yolo11-persian-license-plate-recognition) Detect and Recognize persian license plates using yolo11 and opencv.
 - [Poker Hand Detection and Analysis](https://github.com/Gholamrezadar/yolo11-poker-hand-detection-and-analysis/) Finetuning YOLO11 on a playing card dataset to detect and analyze poker hands.
 - [Persian CAPTCHA OCR](https://github.com/Gholamrezadar/persian_captcha_ocr) Training a CNN-LSTM model to predict text on persian CAPTCHA.
+- [DINOv3 Image Search (AI)](https://github.com/Gholamrezadar/dinov3_image_search) Reverse Image Search with DINOv3 (Efficient on CPU).
+- [Modal Fashion-MNIST demo (AI)](https://github.com/Gholamrezadar/modal_fashion_mnist) Training Fashion-MNIST using modal.
 - [Image Captioning using Ollama](https://github.com/Gholamrezadar/ollama-image-captioning) Captions images using Ollama and a multimodal model like Gemma3:4b.
 - [Rock Paper Scissor Detection](https://github.com/Gholamrezadar/yolo11-rock-paper-scissors-detection) Detect and classify hand gestures of the rock paper scissors game by fine-tuning yolo11.
 - [Football Juggle Counter](https://github.com/Gholamrezadar/football-juggle-counter) Counting the number of times a player juggles the ball using YOLO object detection.
@@ -108,16 +110,19 @@
 - [Name Nationality Classification](https://github.com/Gholamrezadar/name-nationality-classification) The most basic NLP pytorch project. Classifying names using a character-level MLP and RNN.
 
 #### 🌞 Computer Graphics / GPU Programming
+- [Stable Fluids Raylib (AI)](https://github.com/Gholamrezadar/stable_fluids_ai_assisted) Implementation of Stable Fluids paper.
+- [Spatial Aware Brush (AI)](https://github.com/Gholamrezadar/spatial-aware-brush) Demo implementation of Adobe project deep brush.
 - [UPenn CUDA Path Tracer](https://github.com/Gholamrezadar/CIS5650-CUDA-Project3-CUDA-Path-Tracer) WIP
 - [UPenn Stream Compaction](https://github.com/Gholamrezadar/CIS5650-CUDA-Project2-Stream-Compaction) WIP
 - [UPenn Flocking Simulation](https://github.com/Gholamrezadar/CIS5650-CUDA-Project1-CUDA-Flocking) WIP
 - [UPenn MatMul](https://github.com/Gholamrezadar/CIS5650-CUDA-Project0-Getting-Started) UPenn GPU Programming and Architecture Project 0 - Intro to GPU Programming (MatMul, Tiled MatMul, SAXPY, Transpose, ...) 
-- [miniGL - Paint](https://github.com/Gholamrezadar/minigl-hello-paint) Simple paint app.
 - [Hello Triangle WebGPU](https://github.com/Gholamrezadar/hello-triangle-webgpu) Hello Triangle in WebGPU (js).
+- [miniGL - Paint (AI)](https://github.com/Gholamrezadar/minigl-hello-paint) Simple paint app.
 - [miniGL - Shadow Mapping](https://github.com/Gholamrezadar/minigl-shadow-mapping) Implementing shadow mapping related techniques in opengl.
+- [miniGL - Hello Cube](https://github.com/Gholamrezadar/minigl-hello-cube) A minimal opengl hello cube boilerplate project (CMake)
 - [GHDgl](https://github.com/Gholamrezadar/GHDgl) My OpenGL experimentation and learning sandbox.
-- [Bloom-c++](https://github.com/Gholamrezadar/bloom_cpp) A modern bloom effect implemented on the CPU using C++;
-- [OpenGL Advanced Bloom](https://github.com/Gholamrezadar/opengl_advanced_bloom) A modern bloom effect in OpenGL
+- [Bloom-c++ (AI)](https://github.com/Gholamrezadar/bloom_cpp) A modern bloom effect implemented on the CPU using C++;
+- [OpenGL Advanced Bloom (AI)](https://github.com/Gholamrezadar/opengl_advanced_bloom) A modern bloom effect in OpenGL
 - [GHDpt-c++](https://github.com/Gholamrezadar/GHDpt-cpp) An improvement on [GHD Path Tracer](https://github.com/Gholamrezadar/GHD-Path-Tracer). Added multithreading, GUI (Hazelnut + imgui) and progressive rendering.
 - [GHD Path Tracer](https://github.com/Gholamrezadar/GHD-Path-Tracer) A simple path tracer I built by following the "raytracing in a weekend" book.
 - [Circle Packing](https://github.com/Gholamrezadar/circle-packing) Packing circles without overlap in a plane!
@@ -130,7 +135,6 @@
 - [Shadow Visualization thing](https://editor.p5js.org/Gholamrezadar/full/Qu1qX2DeU) Simple visualization of a circle casting a 2D shadow.
 - [Voronoi Diagram](https://editor.p5js.org/Gholamrezadar/full/GLUKDC5Xe) Draw the Voronoi pattern using p5*js. [Wikipedia](https://en.wikipedia.org/wiki/Voronoi_diagram)
 - [Simple Cube using Perspective Projection](https://editor.p5js.org/Gholamrezadar/full/PHjIi-n2V) A simple 3D cube projected using perspective projection on 2D plane using a camera.
-- [miniGL - Hello Cube](https://github.com/Gholamrezadar/minigl-hello-cube) A minimal opengl hello cube boilerplate project (CMake)
 - [Raylib + imgui boilerplate](https://github.com/Gholamrezadar/raylib_imgui_example) A boilerplate project for using imgui with Raylib (CMake)
 
 #### 📸 Image Processing
@@ -144,20 +148,23 @@
 - [Tilable Texture Vizualizer](https://github.com/Gholamrezadar/tileable-texture-vizualizer) A helper tool to crop a tileable portion of a texture.
 - [OpenCV Face Filter](https://github.com/Gholamrezadar/snapchat-face-filter) A Snapchat-like face filter implementation using Python and OpenCV.
 
-#### 🖥️ Desktop Apps
+#### 🖥️ Apps
+- [GHD Crop tool (AI)](https://github.com/Gholamrezadar/ghd_crop/) A small crop GUI app for cropping and saving screenshots with handy features.
+- [GHD GPS Tracker (AI)](https://github.com/Gholamrezadar/ghd_gps_tracker) Andriod GPS route tracker made with kotlin.
 - [GHD Game Launcher](https://github.com/Gholamrezadar/ghd_game_launcher) An offline launcher for Games and Applications made with Qt and QML.
 - [GHDcode](https://github.com/Gholamrezadar/GHDcode) A simple text editor written in C++ using raylib.
 
 #### 🌐 Web Dev
-- [GHD Books](https://github.com/Gholamrezadar/ghd-books)[🔗](https://ghd-books.vercel.app/) AI written personal booklets on various topics.
-- [OpenAI API Proxy+Dashboard](https://github.com/Gholamrezadar/openai-proxy) A proxy and a dashboard for analyzing OpenAI Compatible endpoints.
-- [ComfyUI Chat](https://github.com/Gholamrezadar/comfyui-chat) A modern chat interface for image creation and editing backed by ComfyUI.
-- [SSE Practice](https://github.com/Gholamrezadar/ghd-sse-practice) Custom Server Sent Events Practice for future projects.
-- [ComfyUI API Practice](https://github.com/Gholamrezadar/comfyui-api-practice) Trying to learn how ComfyUI API works for future projects.
-- [Github Direct Downloader](https://github.com/Gholamrezadar/github-direct-downloader)[🔗](https://github-direct-downloader.vercel.app/) Want to download a just one folder or a single file from a Github repo?
-- [Music Note Transformer](https://github.com/Gholamrezadar/music-note-transformer/) [🔗](https://music-note-transformer.vercel.app/) Transforms piano music notes to https://www.onlinepianist.com/virtual-piano format.
-- [GHDratings](https://github.com/Gholamrezadar/GHDratings) [🔗](https://ghdratings.vercel.app/) A Feature-rich episode ratings browser web-app targeting Naruto & Naruto Shippuden.
-- [GHDvarzesh](https://github.com/Gholamrezadar/ghdvarzesh) [🔗](https://ghdvarzesh.vercel.app/) A more modern and accessible frontend for varzesh3.com
+- [GHD ASR Studio (AI)](https://github.com/Gholamrezadar/GHD_ASR_Studio) ASR Studio with speaker detection.
+- [GHD Books (AI)](https://github.com/Gholamrezadar/ghd-books)[🔗](https://ghd-books.vercel.app/) AI written personal booklets on various topics.
+- [OpenAI API Proxy+Dashboard (AI)](https://github.com/Gholamrezadar/openai-proxy) A proxy and a dashboard for analyzing OpenAI Compatible endpoints.
+- [ComfyUI Chat (AI)](https://github.com/Gholamrezadar/comfyui-chat) A modern chat interface for image creation and editing backed by ComfyUI.
+- [SSE Practice (AI)](https://github.com/Gholamrezadar/ghd-sse-practice) Custom Server Sent Events Practice for future projects.
+- [ComfyUI API Practice (AI)](https://github.com/Gholamrezadar/comfyui-api-practice) Trying to learn how ComfyUI API works for future projects.
+- [Github Direct Downloader (AI)](https://github.com/Gholamrezadar/github-direct-downloader)[🔗](https://github-direct-downloader.vercel.app/) Want to download a just one folder or a single file from a Github repo?
+- [Music Note Transformer (AI)](https://github.com/Gholamrezadar/music-note-transformer/) [🔗](https://music-note-transformer.vercel.app/) Transforms piano music notes to https://www.onlinepianist.com/virtual-piano format.
+- [GHDratings (AI)](https://github.com/Gholamrezadar/GHDratings) [🔗](https://ghdratings.vercel.app/) A Feature-rich episode ratings browser web-app targeting Naruto & Naruto Shippuden.
+- [GHDvarzesh (AI)](https://github.com/Gholamrezadar/ghdvarzesh) [🔗](https://ghdvarzesh.vercel.app/) A more modern and accessible frontend for varzesh3.com
 - [Spotify Widget Canvas](https://github.com/Gholamrezadar/spotify-widget-react-canvas) [🔗](https://spotify-widget-canvas.vercel.app/) Recreating the Spotify/Samsung music widget using canvas.
 - [Ollama Direct Downloader](https://github.com/Gholamrezadar/ollama-direct-downloader) [🔗](https://ollama-direct-downloader.vercel.app/) Get direct download links for ollama models for faster downloads.
 - [GHD Snippets website](https://github.com/Gholamrezadar/ghd-snippets-next) [🔗](http://ghd-snippets.vercel.app) A web app for managing my personal Python/ML code snippets.
